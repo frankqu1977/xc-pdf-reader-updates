@@ -1,7 +1,7 @@
 {
-  "version": "1.2.399",
-  "url": "https://frankqu1977.github.io/xc-pdf-reader-updates/XC_PDF_Reader_1.2.399.zip",
-  "sha256": "3433d5db01a3dd70183cc325a68779a0dd61a270ea9c41de77e8fb496bac6fc3",
-  "size": 23891017,
-  "notes": "V1.2.399 正式版：启动/打印/选区修复与内存回收；详见 README 和更新日志。"
+  "version": "1.2.404",
+  "url": "https://github.com/frankqu1977/xc-pdf-reader-updates/releases/download/v1.2.404/XC_PDF_Reader_1.2.404.zip",
+  "sha256": "f4c7a94d38a904397530677c54a4cd8179052642e09a3a3a628c4a2e87c38b3c",
+  "size": 23865120,
+  "notes": "XC PDF Reader V1.2.404：全新应用图标（PDF 图形 + 品牌红），同步安装包/便携版/在线更新。"
 }
