@@ -2,7 +2,7 @@
 
 > 面向 Windows 的轻量 PDF / OFD / XPS / PostScript / Markdown 阅读、标注与文档处理工具。
 >
-> 当前版本：**V1.2.399**（2026-11-27）
+> 当前版本：**V1.2.404**（2026-11-29）
 
 XC PDF Reader 把阅读、检索、批注、表单、OCR、翻译和打印放进同一个窗口，减少在多个软件之间来回切换。程序基于 WPF / .NET Framework 4.8.1，安装包不额外分发运行时。
 
@@ -12,13 +12,13 @@ XC PDF Reader 把阅读、检索、批注、表单、OCR、翻译和打印放进
 
 | 类型 | 文件 | 适用场景 |
 |---|---|---|
-| 安装版（推荐） | `XC_PDF_Reader_1.2.399_Setup.exe` | 普通用户，自动创建开始菜单项与卸载入口 |
-| 便携版 | `XC_PDF_Reader_1.2.399_Portable_Net481.zip` | 解压即用，不写安装目录，适合 U 盘或受控环境 |
-| 在线更新包 | `XC_PDF_Reader_1.2.399.zip` | 阅读器内置“检查更新”使用，也可手动覆盖便携目录 |
+| 安装版（推荐） | `XC_PDF_Reader_1.2.404_Setup.exe` | 普通用户，自动创建开始菜单项与卸载入口 |
+| 便携版 | `XC_PDF_Reader_1.2.404_Portable_Net481.zip` | 解压即用，不写安装目录，适合 U 盘或受控环境 |
+| 在线更新包 | `XC_PDF_Reader_1.2.404.zip` | 阅读器内置“检查更新”使用，也可手动覆盖便携目录 |
 
 - 在线更新清单：<https://frankqu1977.github.io/xc-pdf-reader-updates/update.json>
-- 在线更新包：<https://frankqu1977.github.io/xc-pdf-reader-updates/XC_PDF_Reader_1.2.399.zip>
-- 安装版 / 便携版：由本地 `bin\Publish` 构建产物分发，本仓库不提供 GitHub Release 下载。
+- 在线更新包：<https://github.com/frankqu1977/xc-pdf-reader-updates/releases/download/v1.2.404/XC_PDF_Reader_1.2.404.zip>
+- 安装版 / 便携版：<https://github.com/frankqu1977/xc-pdf-reader-updates/releases/tag/v1.2.404>
 
 ---
 
@@ -91,13 +91,13 @@ XC PDF Reader 把阅读、检索、批注、表单、OCR、翻译和打印放进
 
 ### 安装版
 
-1. 获取 `XC_PDF_Reader_1.2.399_Setup.exe` 并运行安装向导。
+1. 获取 `XC_PDF_Reader_1.2.404_Setup.exe` 并运行安装向导。
 2. 运行安装向导，按需勾选桌面快捷方式。
 3. 安装前会检测 .NET Framework 4.8.1；已有实例运行时，安装程序会提示关闭。
 
 ### 便携版
 
-1. 获取 `XC_PDF_Reader_1.2.399_Portable_Net481.zip` 并解压到固定目录。
+1. 获取 `XC_PDF_Reader_1.2.404_Portable_Net481.zip` 并解压到固定目录。
 2. 运行 `XC PDF Reader.exe`。
 3. 不要直接从压缩包的临时视图运行，否则在线更新只会写入临时目录。
 
@@ -131,7 +131,7 @@ $env:Path = 'C:\Program Files\dotnet;C:\Windows\System32;' + $env:Path
 
 ```powershell
 # 1. 便携目录 + 便携 zip
-pwsh -File .\Installer\PublishNet481.ps1 -Version 1.2.399
+pwsh -File .\Installer\PublishNet481.ps1 -Version 1.2.404
 
 # 2. Inno Setup 安装包
 & 'C:\Program Files (x86)\Inno Setup 6\ISCC.exe' .\Installer\XC_PDF_Reader.iss
@@ -142,9 +142,9 @@ pwsh -File .\Tools\BuildUpdatePackage.ps1
 
 发布产物分别位于：
 
-- `bin\Publish\Net481\XC_PDF_Reader_1.2.399_Portable_Net481.zip`
-- `bin\Publish\03_Setup\XC_PDF_Reader_1.2.399_Setup.exe`
-- `Updates\XC_PDF_Reader_1.2.399.zip`
+- `bin\Publish\Net481\XC_PDF_Reader_1.2.404_Portable_Net481.zip`
+- `bin\Publish\03_Setup\XC_PDF_Reader_1.2.404_Setup.exe`
+- `Updates\XC_PDF_Reader_1.2.404.zip`
 - `Updates\update.json`
 
 ---
