@@ -1,7 +1,7 @@
 {
-    "version":  "1.3.002",
-    "url":  "https://github.com/frankqu1977/xc-pdf-reader-updates/releases/download/v1.3.002/XC_PDF_Reader_1.3.002.zip",
-    "sha256":  "75f874efd5031846709ecab4d6c20c8bd1b208bacb316622bb9b693b6ba1ca7d",
-    "size":  24359892,
-    "notes":  "Full package V1.3.002"
+  "version": "1.3.003",
+  "url": "https://github.com/frankqu1977/xc-pdf-reader-updates/releases/download/v1.3.003-fix/XC_PDF_Reader_1.3.003.zip",
+  "sha256": "96f4cde0605a97ba90a2145655b73da1741c9c15da4df4f616c53aa2bffb4737",
+  "size": 24630642,
+  "notes": "Full package V1.3.003"
 }
