@@ -1,7 +1,7 @@
 {
-  "version": "1.3.001",
-  "url": "https://github.com/frankqu1977/xc-pdf-reader-updates/releases/download/v1.3.001/XC_PDF_Reader_1.3.001.zip",
-  "sha256": "4e97368d8ed789a405eed630f61886ff1d48a8d35b28160451a037561e9a3cb9",
-  "size": 24341430,
-  "notes": "XC PDF Reader V1.3.001：新增插件操作图文使用说明与开发说明，补充 AI 插件管理、能力插件中心的导入/启停/删除与失败排查；版本显示完整保留 1.3.001。"
+    "version":  "1.3.002",
+    "url":  "https://github.com/frankqu1977/xc-pdf-reader-updates/releases/download/v1.3.002/XC_PDF_Reader_1.3.002.zip",
+    "sha256":  "75f874efd5031846709ecab4d6c20c8bd1b208bacb316622bb9b693b6ba1ca7d",
+    "size":  24359892,
+    "notes":  "Full package V1.3.002"
 }
