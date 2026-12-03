@@ -1,7 +1,7 @@
 {
-  "version": "1.3.012",
-  "url": "https://github.com/frankqu1977/xc-pdf-reader-updates/releases/download/v1.3.012/XC_PDF_Reader_1.3.012.zip",
-  "sha256": "5ff141c38cacf680b461af4267fc4ccf9bf716849224e410a3623035a838b678",
-  "size": 24639228,
-  "notes": "V1.3.012：使用说明更新；安装器检测到运行实例后点击确定自动关闭并继续安装；矩形/椭圆四角缩放、直线/箭头端点拉伸与 360° 旋转保持可用。"
+  "version": "1.3.020",
+  "url": "https://github.com/frankqu1977/xc-pdf-reader-updates/releases/download/v1.3.020/XC_PDF_Reader_1.3.020.zip",
+  "sha256": "d09a0d617f5e32bba4e8e17e9ee50c3cad71e0a02e9a6c45842ce11f5342d2d6",
+  "size": 25569095,
+  "notes": "Full package V1.3.020"
 }
