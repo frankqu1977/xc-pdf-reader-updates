@@ -1,7 +1,7 @@
 {
-  "version": "1.3.059",
-  "url": "https://github.com/frankqu1977/xc-pdf-reader-updates/releases/download/v1.3.059/XC_PDF_Reader_1.3.059.zip",
-  "sha256": "4399e1192f82dd76111abc5a9d3d38c71c46d1462b56154a07b8806c90400033",
-  "size": 25588765,
-  "notes": "XC PDF Reader 1.3.059：修复公式页渲染错乱定位（新增 --pageshot 渲染探针，确认源文件文本层损坏）；新增 --longrun 长跑泄漏验证；选区走廊过滤修复延续。"
+  "version": "1.3.067",
+  "url": "https://github.com/frankqu1977/xc-pdf-reader-updates/releases/download/v1.3.067/XC_PDF_Reader_1.3.067_Update.zip",
+  "sha256": "d9937e11f16d5f0dff3e8246444327b381159aa1bbf7cea658eeab20d79402e4",
+  "size": 25590406,
+  "notes": "1.3.067：Markdown 代码块语言标注改为 Language：语言类型；书签翻页跟随修复"
 }
