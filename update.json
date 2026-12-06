@@ -1,7 +1,7 @@
 {
-  "version": "1.3.067",
-  "url": "https://github.com/frankqu1977/xc-pdf-reader-updates/releases/download/v1.3.067/XC_PDF_Reader_1.3.067_Update.zip",
-  "sha256": "d9937e11f16d5f0dff3e8246444327b381159aa1bbf7cea658eeab20d79402e4",
-  "size": 25590406,
-  "notes": "1.3.067：Markdown 代码块语言标注改为 Language：语言类型；书签翻页跟随修复"
+  "version": "1.3.073",
+  "url": "https://github.com/frankqu1977/xc-pdf-reader-updates/releases/download/v1.3.073/XC_PDF_Reader_1.3.073.zip",
+  "sha256": "32aa40625842be3fc4feaab8254468d5d63596b45a0eaec862ada3c112aa369e",
+  "size": 25605514,
+  "notes": "1. 撤销快照改为并行分块压缩（XPAC）：60MB 文档快照 1.9s -> 0.25s，千页文档不再卡顿\n2. 压不动的大文档改存原样字节，撤销/保存前少等一次整份 gzip\n3. 回归脚本新增「撤销快照打包/回放」用例，四项回归全通过"
 }
