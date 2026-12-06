@@ -1,7 +1,7 @@
 {
-  "version": "1.3.073",
-  "url": "https://github.com/frankqu1977/xc-pdf-reader-updates/releases/download/v1.3.073/XC_PDF_Reader_1.3.073.zip",
-  "sha256": "32aa40625842be3fc4feaab8254468d5d63596b45a0eaec862ada3c112aa369e",
-  "size": 25605514,
-  "notes": "1. 撤销快照改为并行分块压缩（XPAC）：60MB 文档快照 1.9s -> 0.25s，千页文档不再卡顿\n2. 压不动的大文档改存原样字节，撤销/保存前少等一次整份 gzip\n3. 回归脚本新增「撤销快照打包/回放」用例，四项回归全通过"
+  "version": "1.3.074",
+  "url": "https://github.com/frankqu1977/xc-pdf-reader-updates/releases/download/v1.3.074/XC_PDF_Reader_1.3.074.zip",
+  "sha256": "c166913fe7b5fa57460eb80f7c86f94c108a0054aba419dc64451919e795ce48",
+  "size": 25605792,
+  "notes": "1. 撤销快照改为并行分块压缩（XPAC）：60MB 文档快照 1.9s -> 0.25s\n2. 压不动的大文档改存原样字节，撤销/保存前少等一次整份 gzip\n3. 回归脚本新增「撤销快照打包/回放」用例，四项回归全通过\n4. 版本号重打为 1.3.074（代码同 1.3.073），用于完成发布"
 }
