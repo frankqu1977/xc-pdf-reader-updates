@@ -1,7 +1,7 @@
 {
-  "version": "1.3.074",
-  "url": "https://github.com/frankqu1977/xc-pdf-reader-updates/releases/download/v1.3.074/XC_PDF_Reader_1.3.074.zip",
-  "sha256": "c166913fe7b5fa57460eb80f7c86f94c108a0054aba419dc64451919e795ce48",
-  "size": 25605792,
-  "notes": "1. 撤销快照改为并行分块压缩（XPAC）：60MB 文档快照 1.9s -> 0.25s\n2. 压不动的大文档改存原样字节，撤销/保存前少等一次整份 gzip\n3. 回归脚本新增「撤销快照打包/回放」用例，四项回归全通过\n4. 版本号重打为 1.3.074（代码同 1.3.073），用于完成发布"
+  "version": "1.3.080",
+  "url": "https://github.com/frankqu1977/xc-pdf-reader-updates/releases/download/v1.3.080/XC_PDF_Reader_1.3.080.zip",
+  "sha256": "2da52c229825aec5633dc3ac1c86f3af14bc14654e2c2eb20ce589ec6979219b",
+  "size": 26170525,
+  "notes": "V1.3.080\n- 文件菜单「导出为 PDF」按当前文档格式显隐：打开 PDF 时不再显示，OFD/XPS/PostScript/Markdown 才显示；另存为真 PDF 后立即收起。\n- 书签有子书签时默认显示倒三角，不再需要鼠标悬停才出现（叶子节点仍不显示三角）。\n- 「导出为 PDF」的系统另存为/选择文件对话框改为显示在屏幕正中央（按当前显示器工作区居中，只定位一次，不影响手动拖动）。\n- 扫描版书籍 OCR：行聚类基线不齐必须换行；页边竖排书名整条旋转识别；每页自带劣质文字层时开跑前询问是否覆盖重新识别。\n- OCR 文字识别结果支持导出 Markdown。"
 }
