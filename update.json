@@ -1,7 +1,7 @@
 {
-  "version": "1.3.080",
-  "url": "https://github.com/frankqu1977/xc-pdf-reader-updates/releases/download/v1.3.080/XC_PDF_Reader_1.3.080.zip",
-  "sha256": "2da52c229825aec5633dc3ac1c86f3af14bc14654e2c2eb20ce589ec6979219b",
-  "size": 26170525,
-  "notes": "V1.3.080\n- 文件菜单「导出为 PDF」按当前文档格式显隐：打开 PDF 时不再显示，OFD/XPS/PostScript/Markdown 才显示；另存为真 PDF 后立即收起。\n- 书签有子书签时默认显示倒三角，不再需要鼠标悬停才出现（叶子节点仍不显示三角）。\n- 「导出为 PDF」的系统另存为/选择文件对话框改为显示在屏幕正中央（按当前显示器工作区居中，只定位一次，不影响手动拖动）。\n- 扫描版书籍 OCR：行聚类基线不齐必须换行；页边竖排书名整条旋转识别；每页自带劣质文字层时开跑前询问是否覆盖重新识别。\n- OCR 文字识别结果支持导出 Markdown。"
+  "version": "1.3.081",
+  "url": "https://github.com/frankqu1977/xc-pdf-reader-updates/releases/download/v1.3.081/XC_PDF_Reader_1.3.081.zip",
+  "sha256": "72a841a0134ae006b84d8013d0111256f92bf396b4c5294a7a0cc8310a5286ff",
+  "size": 26171354,
+  "notes": "书签「当前小节」绿色底板与行文字垂直对齐\n\n- 现象：打开文档后，侧栏当前阅读位置那一行的色带压在行上方，文字贴着色带下沿。\n- 原因：底板位置只在选中那一刻算一次；打开文档时 IsSelected / BringIntoView 的滚动发生在之后，而 ScrollViewer.ScrollChanged 被 TreeView 内部 ScrollViewer 标为 Handled，外层处理器收不到，底板停在滚动前的旧坐标（实测差 7.2 DIP）。\n- 改法：handledEventsToo 接住 ScrollChanged；新增 LayoutUpdated 兜底跟踪（覆盖布局补间、行高/字体/DPI 变化）；位置无变化时跳过赋值。\n- 实测：色带 y=328..353，文字 y=335..347，上留白 7px、下留白 6px，文字落在底板正中（改前色带 y=319..344，上移 8~11px）。\n- 回归：Run-Regression.ps1 6/6 PASS。"
 }
