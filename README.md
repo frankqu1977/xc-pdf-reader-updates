@@ -2,7 +2,7 @@
 
 > 面向 Windows 的轻量 PDF / OFD / XPS / PostScript / Markdown 阅读、标注与文档处理工具。
 >
-> 当前版本：**V1.2.404**（2026-11-29）
+> 当前版本：**V1.3.101**（2026-12-19）
 
 XC PDF Reader 把阅读、检索、批注、表单、OCR、翻译和打印放进同一个窗口，减少在多个软件之间来回切换。程序基于 WPF / .NET Framework 4.8.1，安装包不额外分发运行时。
 
@@ -12,13 +12,13 @@ XC PDF Reader 把阅读、检索、批注、表单、OCR、翻译和打印放进
 
 | 类型 | 文件 | 适用场景 |
 |---|---|---|
-| 安装版（推荐） | `XC_PDF_Reader_1.2.404_Setup.exe` | 普通用户，自动创建开始菜单项与卸载入口 |
-| 便携版 | `XC_PDF_Reader_1.2.404_Portable_Net481.zip` | 解压即用，不写安装目录，适合 U 盘或受控环境 |
-| 在线更新包 | `XC_PDF_Reader_1.2.404.zip` | 阅读器内置“检查更新”使用，也可手动覆盖便携目录 |
+| 安装版（推荐） | `XC_PDF_Reader_1.3.101_Setup.exe` | 普通用户，自动创建开始菜单项与卸载入口 |
+| 便携版 | `XC_PDF_Reader_1.3.101_Portable_Net481.zip` | 解压即用，不写安装目录，适合 U 盘或受控环境 |
+| 在线更新包 | `XC_PDF_Reader_1.3.101.zip` | 阅读器内置“检查更新”使用，也可手动覆盖便携目录 |
 
 - 在线更新清单：<https://frankqu1977.github.io/xc-pdf-reader-updates/update.json>
-- 在线更新包：<https://github.com/frankqu1977/xc-pdf-reader-updates/releases/download/v1.2.404/XC_PDF_Reader_1.2.404.zip>
-- 安装版 / 便携版：<https://github.com/frankqu1977/xc-pdf-reader-updates/releases/tag/v1.2.404>
+- 在线更新包：<https://github.com/frankqu1977/xc-pdf-reader-updates/releases/download/v1.3.101/XC_PDF_Reader_1.3.101.zip>
+- 安装版 / 便携版：<https://github.com/frankqu1977/xc-pdf-reader-updates/releases/tag/v1.3.101>
 
 ---
 
