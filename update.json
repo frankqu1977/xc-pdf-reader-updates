@@ -1,7 +1,7 @@
 {
-  "version": "1.3.118",
-  "url": "https://github.com/frankqu1977/xc-pdf-reader-updates/releases/download/v1.3.118/XC_PDF_Reader_1.3.118.zip",
-  "sha256": "d6ab1102fe9a874a8bedfbf6b190aa820df6a85f0ebf08b16a9c1568e87e1316",
-  "size": 26215954,
-  "notes": "查找高亮与收起行为修复：命中高亮对齐（改 pdfium 原生搜索）、收起查找栏不再跳页、重新展开自动恢复高亮；文本输入框内按键不再劫持文档命令"
+  "version": "1.3.132",
+  "url": "https://github.com/frankqu1977/xc-pdf-reader-updates/releases/download/v1.3.132/XC_PDF_Reader_1.3.132.zip",
+  "sha256": "0f5d06e9fdedb9201ec64706616af0cd945f9ae2112f480eb33bd66ae1692bc8",
+  "size": 26291970,
+  "notes": "查找栏体验修复：重新展开自动恢复命中高亮且不跳页、回车定位到最近命中、命中改为淡黄高亮、状态栏显示「第 n / N 项」并支持收起隐藏；同时修复查找的并发释放隐患与滚动掉帧，状态栏标注计数改为轻量计数"
 }
