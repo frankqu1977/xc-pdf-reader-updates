@@ -1,7 +1,7 @@
 {
-  "version": "1.3.173",
-  "url": "https://github.com/frankqu1977/xc-pdf-reader-updates/releases/download/v1.3.173/XC_PDF_Reader_1.3.173.zip",
-  "sha256": "8950af1dfdc50de0b8354bafdefb8610e051166e327c73df6f78cf4cd5bc89f9",
-  "size": 26385878,
-  "notes": "Full package V1.3.173"
+  "version": "1.3.174",
+  "url": "https://github.com/frankqu1977/xc-pdf-reader-updates/releases/download/v1.3.174/XC_PDF_Reader_1.3.174.zip",
+  "sha256": "3ec1c5c582950df19bbbdcaf56f2aaae1b9b2e0ba5500dc36161fdf772a0a65c",
+  "size": 26386624,
+  "notes": "Markdown 公式显示修复：\n- 修复 \\quad/\\qquad 等水平空白命令被当成字面量渲染（此前显示成单词 quad 并紧贴后续符号）\n- 补全 \\, \\; \\! \\& \\_ \\$ \\# \\% \\| 等转义单字符命令\n- 公式字体改为衬线 Times New Roman：变量斜体、数字与运算符正体\n- 保留文本片段内部空格，中文短语不再挤成一团\n- Markdown 转换缓存版本顺延至 12，旧缓存自动重建\n构建：Release x64，0 error 0 warning；回归 9 项全 PASS。"
 }
